@@ -1,8 +1,9 @@
 <h1><a href="" >Home</a></h1>
-<h1>🚐 개발환경 구축</h1>
+<h1>🚐 로컬개발환경 세팅</h1>
 <ul>
-  <li><a href="" >⏰ 설정1 </a></li>
-  <li><a href="" >🏨설정2 </a></li>
+  <li><a href="" >⏰ 이클립스 글로벌 환경설정 </a></li>
+  <li><a href="" >⏰ 소스 내려받기 </a></li>
+  <li><a href="" >🏨 이클립스 import </a></li>
 </ul>
 
 <h1>📱코딩가이드</h1>
