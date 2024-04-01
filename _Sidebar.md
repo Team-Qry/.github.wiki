@@ -1,7 +1,7 @@
 <h1><a href="../wiki" >Home</a></h1>
 <h1>🚐 로컬개발환경 세팅</h1>
 <ul>
-  <li><a href="./eclipse_global_setting" >💾 이클립스 글로벌 환경설정 </a></li>
+  <li><a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a></li>
   <li><a href="" >⏰ git cloning </a></li>
   <li><a href="" >🏨 프로젝트 import </a></li>
   <li><a href="" >🏨 App 기동 </a></li>
