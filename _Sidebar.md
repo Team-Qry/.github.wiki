@@ -1,4 +1,4 @@
-<h1><a href="" >Home</a></h1>
+<h1><a href="../wiki" >Home</a></h1>
 <h1>🚐 로컬개발환경 세팅</h1>
 <ul>
   <li><a href="./eclipse_global_setting" >💾 이클립스 글로벌 환경설정 </a></li>
