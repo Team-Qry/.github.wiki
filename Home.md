@@ -5,7 +5,7 @@
 이번 페이지에서는 기본적인 스펙과 디렉토리구조, 패키지 구조를 살펴보겠습니다.
 
 ### 개발환경
-- *JDK 11* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" >temurin adoption</a>
+- *JDK 11* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
 - *Oracle*
 - *Spring boot 2.7.8*
 - *myBatis 2.3.0*
