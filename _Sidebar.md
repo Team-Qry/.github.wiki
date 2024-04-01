@@ -4,6 +4,7 @@
   <li><a href="" >💾 이클립스 글로벌 환경설정 </a></li>
   <li><a href="" >⏰ git cloning </a></li>
   <li><a href="" >🏨 프로젝트 import </a></li>
+  <li><a href="" >🏨 App 기동 </a></li>
 </ul>
 
 <h1>📱코딩가이드</h1>
