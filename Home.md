@@ -6,6 +6,7 @@
 
 ### 개발환경
 - *JDK 11*
+- *Oracle*
 - *Spring boot 2.7.8*
 - *myBatis 2.3.0*
 - *springdoc-openapi-ui 1.7.0*      
