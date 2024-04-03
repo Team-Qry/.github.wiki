@@ -14,7 +14,7 @@
     </details>
   </li>
   <li><a href="./import-[local‐resource-프로젝트]" >⏰ import[local-resource] </a></li>
-  <li><a href="./app‐project-import" >🏨 import[app-project] </a></li>
+  <li><a href="./import-[app-프로젝트]" >🏨 import[app-project] </a></li>
   <li><a href="./start-app" >🛠️ App 기동 </a></li>
 </ul>
 
