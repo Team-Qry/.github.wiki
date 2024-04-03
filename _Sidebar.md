@@ -5,7 +5,7 @@
   <li>
     <a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a>
     <details>
-      <summary> 글로벌 환경설정 서브메뉴</summary>
+      <summary>서브메뉴</summary>
       <ul>
         <li> <a href="./이클립스-JRE-설정" >☕️ 이클립스 JRE 설정 </a> </li>
         <li> <a href="./이클립스-롬복-설정" >🎞️ 롬복 설정 </a> </li>
