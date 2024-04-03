@@ -19,5 +19,5 @@ Git Repositories 선택 후 Open 버튼 을 클릭.
 
 
 
-
+# 브랜치 전략
 
