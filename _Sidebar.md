@@ -2,7 +2,7 @@
 <h1>🚐 로컬개발환경 세팅</h1>
 <ul>
   <li><a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a></li>
-  <li><a href="./local‐resource-import" >⏰ import[local-resource] </a></li>
+  <li><a href="./local‐resource‐import" >⏰ import[local-resource] </a></li>
   <li><a href="./app‐project-import" >🏨 import[app-project] </a></li>
   <li><a href="./start-app" >🛠️ App 기동 </a></li>
 </ul>
