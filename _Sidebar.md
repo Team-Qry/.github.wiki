@@ -1,7 +1,18 @@
 <h1><a href="../wiki" >Microserver개발자 가이드</a></h1>
 <h1>🚐 로컬개발환경 세팅</h1>
+
 <ul>
-  <li><a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a></li>
+  <li>
+    <a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a>
+    <details>
+      <summary> 글로벌 환경설정 서브메뉴</summary>
+      <ul>
+        <li> <a href="./이클립스-JRE-설정" >☕️ 이클립스 JRE 설정 </a> </li>
+        <li> <a href="./이클립스-롬복-설정" >🎞️ 롬복 설정 </a> </li>
+        <li> <a href="./Maven-UserSettings-설정" >⏰ Maven 설정 </a> </li>
+      </ul>
+    </details>
+  </li>
   <li><a href="./local‐resource‐import" >⏰ import[local-resource] </a></li>
   <li><a href="./app‐project-import" >🏨 import[app-project] </a></li>
   <li><a href="./start-app" >🛠️ App 기동 </a></li>
