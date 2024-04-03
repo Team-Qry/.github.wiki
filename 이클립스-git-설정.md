@@ -6,3 +6,10 @@ Microserver 는 소스변경관리에 git 을 사용합니다.
 개발자에 익숙한 방법으로 git환경을 설정할 수 있는데, 
 이번 가이드에서는 가장 기본이 되는 git 커맨드로 관리하는 방법을 살펴봅니다.
 
+
+먼저 이클립스에서 git repository 탐색기를 추가합니다. 
+(이클립스메뉴 > Window > show view > other).    
+<img width="500" alt="이클립스 ShowView 오픈" src="https://github.com/Team-Qry/.github/assets/8400461/807aadf3-aab3-41a4-bfe7-e3fee2d57f9e">    
+
+
+
