@@ -27,7 +27,7 @@ local-resource 프로젝트는 application을 실행에 필요한 core라이브�
 사전에 local-resource 프로젝트가 임포트 되어 있어야 이번 작업을 진행할 수 있으므로
 다음 링크에서 local-resource 프로젝트를 import 한후 진행해야 한다.   
 
-(<a href="./local‐resource‐import" >local-resource import하기</a>)   
+(<a href="./import-[local‐resource-프로젝트]" >local-resource import하기</a>)   
 
 
 아래는 local-resource 프로젝트에서 config 디렉토리의 구조이다.   
