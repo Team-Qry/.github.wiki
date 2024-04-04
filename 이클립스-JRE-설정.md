@@ -7,8 +7,10 @@
 <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>   
 (프로젝트가 폐쇄망이라서 다운로드가 안되는 경우는 담당자에게 문의바람.).   
    
-<참고: adoptium temurin 사이트>.  
-<img width="500" alt="adoptium temurin 다운로드 사이트" src="https://github.com/Team-Qry/.github/assets/8400461/ccfa2fe6-0295-47c9-8076-892376c58819">
+<참고: adoptium temurin 사이트>. 
+
+<div style="border: 1px solid #E5E5E5;" >111</div> 
+<img width="500" alt="adoptium temurin 다운로드 사이트" src="https://github.com/Team-Qry/.github/assets/8400461/ccfa2fe6-0295-47c9-8076-892376c58819" >
 
 
 다운로드 받은 jdk 파일을 압축을 해제한 후 적당한 경로에 복사한다.   
